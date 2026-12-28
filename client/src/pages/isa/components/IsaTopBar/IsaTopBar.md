@@ -1,7 +1,8 @@
 # IsaTopBar
 
-Navy top bar of the ISA shell: brand name on the left, and the three
-global actions on the right — **ISI**, **References** and **Slides**.
+Navy top bar of the ISA shell: brand name on the left (a link back to
+the portfolio home, `/`), and the three global actions on the right —
+**ISI**, **References** and **Slides**.
 It's purely presentational; `IsaApp` owns the open/closed state and
 passes callbacks in.
 
@@ -48,6 +49,7 @@ import IsaTopBar from './components/IsaTopBar/IsaTopBar'
 `IsaTopBar.scss` — block `.isa-topbar`:
 
 - `__bar` navy row (uses `--isa-navy` from `styles/isa.scss`)
+- `__brand` the brand link: white, no underline, fades on hover, white focus ring
 - `__menu` light ghost buttons, `.is-active` when toggled
 - `__menu--primary` outlined variant used for **Slides**
 
