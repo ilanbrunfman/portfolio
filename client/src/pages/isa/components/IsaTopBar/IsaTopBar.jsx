@@ -1,10 +1,14 @@
+import { Link } from 'react-router-dom'
 import Icon from '@/components/ui/icon/Icon'
 import './IsaTopBar.scss'
 
 const IsaTopBar = ({ brand, isiOpen, onToggleIsi, onReferences, hasReferences, onMenu }) => (
     <header className="isa-topbar">
         <div className="isa-topbar__bar">
-            <span className="isa-topbar__brand">{brand}</span>
+            {/* Leaves the ISA: back to the portfolio home page */}
+            <Link to="/" className="isa-topbar__brand" title="Back to the portfolio">
+                {brand}
+            </Link>
             <div className="isa-topbar__actions">
                 <button
                     type="button"

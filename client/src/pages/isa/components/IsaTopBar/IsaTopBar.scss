@@ -16,10 +16,22 @@
         color: #fff;
     }
 
+    // A link back to the portfolio home, styled as the plain brand name.
     &__brand {
         font-size: 1.15rem;
         font-weight: 800;
         letter-spacing: -0.01em;
+        color: inherit;
+        text-decoration: none;
+        border-radius: 6px;
+        transition: opacity 0.15s ease;
+
+        &:hover { opacity: 0.8; }
+
+        &:focus-visible {
+            outline: 2px solid #fff;
+            outline-offset: 3px;
+        }
     }
 
     // Light-ghost action buttons (ISI / References / Slides).
